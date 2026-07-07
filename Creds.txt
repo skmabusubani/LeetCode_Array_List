@@ -1,2 +1,0 @@
-user.name = "subani"
-user.email = "skmabusubani@gmail.com"
